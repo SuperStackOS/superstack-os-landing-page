@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://SuperStackOS.github.io/superstack-os-landing-page/sitemap.xml
